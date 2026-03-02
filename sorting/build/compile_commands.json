@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/Users/knb/Library/CloudStorage/OneDrive-UniversityofPittsburgh/_BoxMigration/Personal/Teaching/ECE0302/ece0302-knb/starter/programming_problems/problem04/sorting/build",
+  "command": "/usr/bin/clang++   -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX14.4.sdk -std=gnu++11 -o CMakeFiles/test-sort.dir/test_sort.cpp.o -c /Users/knb/Library/CloudStorage/OneDrive-UniversityofPittsburgh/_BoxMigration/Personal/Teaching/ECE0302/ece0302-knb/starter/programming_problems/problem04/sorting/test_sort.cpp",
+  "file": "/Users/knb/Library/CloudStorage/OneDrive-UniversityofPittsburgh/_BoxMigration/Personal/Teaching/ECE0302/ece0302-knb/starter/programming_problems/problem04/sorting/test_sort.cpp"
+}
+]

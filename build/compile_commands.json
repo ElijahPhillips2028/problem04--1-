@@ -1,0 +1,7 @@
+[
+{
+  "directory": "C:/Users/elilp/Downloads/problem04 (1)/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++11 -o CMakeFiles\\test-sort.dir\\test_sort.cpp.obj -c \"C:\\Users\\elilp\\Downloads\\problem04 (1)\\sorting\\test_sort.cpp\"",
+  "file": "C:/Users/elilp/Downloads/problem04 (1)/sorting/test_sort.cpp"
+}
+]
